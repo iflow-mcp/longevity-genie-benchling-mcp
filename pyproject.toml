@@ -1,5 +1,5 @@
 [project]
-name = "benchling-mcp"
+name = "iflow-mcp_longevity-genie_benchling-mcp"
 version = "0.1.1"
 description = "MCP server for Benchling platform integration"
 readme = "README.md"
@@ -53,4 +53,4 @@ dev = [
     "pytest>=8.4.1",
     "pytest-asyncio>=0.26.0",
     "ruff>=0.12.0",
-] 
+]
